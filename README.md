@@ -18,7 +18,7 @@ Brings the power of your Android device's Text-to-Speech (TTS) engines to Home A
 
 ## 🤔 Why Wyoming Android TTS?
 
-This project was born out of a desire to use high-quality, local Text-to-Speech voices in Home Assistant, especially for under-resourced languages. Google provides some of the best offline TTS engines available on Android, but there was no easy way to integrate them into Home Assistant's voice ecosystem. This app solves that problem by creating a bridge using the Wyoming protocol.
+This project was born out of a desire to use high-quality, local Text-to-Speech voices in Home Assistant, especially for under-resourced languages. [Marmelade](https://github.com/maxwhipw/marmalade-tts-android) provides some of the best offline TTS engines available on Android, but there was no easy way to integrate them into Home Assistant's voice ecosystem. This app solves that problem by creating a bridge using the Wyoming protocol.
 
 ## 🚀 Getting Started
 
