@@ -47,6 +47,9 @@
             <action android:name="android.speech.tts.TextToSpeech.Engine.ACTION_GET_SAMPLE_TEXT" />
         </intent>
         <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+        <intent>
             <action android:name="android.speech.tts.TextToSpeech.Engine.INTENT_ACTION_TTS_SERVICE" />
         </intent>
     </queries>
