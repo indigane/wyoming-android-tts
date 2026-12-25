@@ -281,7 +281,14 @@ class WyomingTtsService : Service(), TextToSpeech.OnInitListener {
     private fun setupTextToSpeech() {
         AppLogger.log("[TTS] Initializing TextToSpeech engine...", AppLogger.LogLevel.DEBUG)
         try {
+            // if no engine is specified the default one is picked
+            // tts = TextToSpeech(this, this, "app.marmalade.tts")
             tts = TextToSpeech(this, this)
+
+            AppLogger.log("These are the available engines:", AppLogger.LogLevel.DEBUG)
+            tts?.engines?.forEach {
+                AppLogger.log("${it.label}: ${it.name}", AppLogger.LogLevel.DEBUG)
+            }
             tts?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
                 override fun onStart(utteranceId: String?) {
                     AppLogger.log("[TTS] onStart for utteranceId: $utteranceId", AppLogger.LogLevel.INFO)
